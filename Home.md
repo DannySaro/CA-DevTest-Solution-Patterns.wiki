@@ -1,0 +1,1 @@
+# CA DevTest Solution Patterns
